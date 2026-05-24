@@ -1,0 +1,351 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+        display: flex;
+        font-family: "Montserrat", sans-serif;
+        background-color: rgba(0, 0, 0, 0.04);
+    }
+    
+    #conteudo{
+    width: 77.5%;
+    display: flex;
+    flex-direction: column;
+}
+
+#header1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: rgba(0, 0, 0, 0.04);
+
+    width: 22.5%;
+    height: 100vh;
+
+    position: sticky;
+    top: 0;
+
+    padding-top: 40px;
+}
+    
+    #inicio{
+    text-align: center;
+    list-style: none;
+    padding-left: 0;
+}
+    
+    .desativado a {
+        text-decoration: none;
+        color:gray;
+    }
+
+    .desativado a:hover {
+        text-decoration: underline;
+        color: #000000;
+        transform: rotate(5deg);
+}
+
+    #imagem{
+        height: 170px;
+        width: 170px;
+        border-radius: 50%;
+        object-fit: cover;
+    }
+    
+    #louie{
+        font-size: 27px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    
+    li{
+        padding-top: 18px;
+        font-size: 18px;
+        font-weight: 700;
+        cursor: pointer;
+    }
+    
+    .ativado{
+        text-decoration: underline;
+        color:black;
+    }
+    
+    #newsletter{
+        position: absolute;
+        bottom: 0;
+        margin-bottom: 50PX;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        left: 50%;
+    transform: translateX(-50%);
+    }
+    
+    #email{
+        margin-bottom: 13px;
+    
+        color: rgba(0, 0, 0, 0.8);
+        font-weight: 500;
+    }
+    
+    input.email{
+        width: 220px;
+        height: 50px;
+    
+        border: 1px solid #ece4d5;
+        padding-left: 15px;
+    
+        font-size: 14px;
+    
+        background-color: white;
+    }
+
+    .principal {
+    width: 77.5%;
+    min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.topo {
+  background-color: #dac196; 
+  padding: 120px 80px 80px 80px;
+}
+
+.caminho {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+.caminho a, .caminho span {
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 500;
+}
+
+.caminho a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.caminho a:hover {
+  text-decoration: underline;
+}
+
+.caminho span {
+  color: #000;
+}
+
+.topo h1 {
+  font-size: 48px;
+  color: #000;
+  font-weight: 700;
+}
+
+.principal2{
+    padding-bottom: 75px;
+    padding-top: 75px;
+    padding-left: 27px;
+    padding-right: 27px;
+}
+
+.informacoes {
+    width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.informacoes-titulo {
+    margin-left: 70px;
+    width: 100%;
+    margin-bottom: 24px;
+    color: rgb(75, 74, 74);
+}
+
+.informacoes-itens {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 100%;
+    color: grey
+}
+
+.informacoes div{
+    padding: 24px;
+    padding-left: 39px;
+    padding-right: 39px;
+}
+
+.item {
+    color: #000000;
+}
+
+.formulario-e-maps {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 100%;
+}
+.formulario{
+    padding-left: 15px; 
+    padding-right: 15px;
+    width: 37.5%;
+    margin-right: 2.5%;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+textarea{
+    width: 100%;
+    padding: 18px;
+    border: 1px solid #d0d0d0;
+    outline: none;
+    font-size: 20px;
+    color: #777;
+    background: white;
+}
+
+textarea{
+    height: 180px;
+    resize: none;
+}
+
+button{
+    width: 220px;
+    padding: 18px;
+    border: none;
+    border-radius: 40px;
+    background: #cbb487;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    opacity: 0.8;
+}
+
+.maps{
+    padding-top: 150px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: rgb(222, 226, 228);
+    height: 561.5px;
+    width: 37.5%;
+    margin-left: 2.5%;
+    text-align: center;
+}
+
+.icone{
+    width: 60px;
+    height: 60px;
+    background: #7a7a7a;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 25px auto;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.maps h1{
+    font-size: 40px;
+    color: #2f3a4a;
+
+    margin-bottom: 30px;
+}
+
+.maps p{
+    width: 100%;
+    text-align: center;
+    color: #444;
+    font-size: 15px;
+    line-height: 35px;
+}
+
+footer{
+        width: 100%;
+        min-height: 45vh;
+    
+        background-color: #242423;
+    
+        display: flex;
+        justify-content: space-around;
+        align-items: flex-start;
+    
+        margin-top: 120px;
+    
+        padding-top: 70px;
+        padding-left: 60px;
+        padding-right: 60px;
+    }
+    
+    #footer1,
+    #footer2,
+    #footer3{
+        color: white;
+    
+        font-size: 18px;
+        font-weight: 700;
+    
+        letter-spacing: 3px;
+        text-transform: uppercase;
+    
+        margin-bottom: 30px;
+    }
+    
+    
+    
+    .footer-coluna{
+        display: flex;
+        flex-direction: column;
+    }
+    
+    
+    #recent-photos{
+        display: grid;
+        grid-template-columns: repeat(3, 85px);
+        gap: 5px;
+    }
+    
+    #recent-photos img{
+        width: 85px;
+        height: 85px;
+    
+        object-fit: cover;
+    }
+    
+    
+    .archives p{
+        color: rgba(255,255,255,0.7);
+    
+        margin-top: 15px;
+    
+        font-size: 16px;
+    }
+    
+    
+    
+    .contato p{
+        color: rgba(255,255,255,0.7);
+    
+        margin-top: 18px;
+    
+        font-size: 16px;
+    
+        line-height: 1.7;
+    }
